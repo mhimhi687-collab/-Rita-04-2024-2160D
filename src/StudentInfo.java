@@ -1,5 +1,6 @@
 import java.util.Scanner;
 
+//RITA - 04/2024/2160D
 public class StudentInfo {
     public static void main(String[] args) {
 
